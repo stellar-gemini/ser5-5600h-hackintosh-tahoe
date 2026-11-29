@@ -1,0 +1,124 @@
+{
+  "OpenCore/ocvalidate": {
+    "source": "https://github.com/lzhoang2801/OpenCorePkg",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "OpenCore-upstream/Resources": {
+    "source": "https://github.com/acidanthera/OpenCorePkg",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "Lilu": {
+    "source": "https://github.com/acidanthera/Lilu",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "VirtualSMC/SMCLightSensor": {
+    "source": "https://github.com/acidanthera/VirtualSMC",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "AppleALC": {
+    "source": "https://github.com/acidanthera/AppleALC",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "NootedRed": {
+    "source": "https://github.com/ChefKissInc/NootedRed",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "ForgedInvariant": {
+    "source": "https://github.com/ChefKissInc/ForgedInvariant",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "NVMeFix": {
+    "source": "https://github.com/acidanthera/NVMeFix",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "RestrictEvents": {
+    "source": "https://github.com/acidanthera/RestrictEvents",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "BrightnessKeys": {
+    "source": "https://github.com/acidanthera/BrightnessKeys",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "BlueToolFixup": {
+    "source": "https://github.com/acidanthera/BrcmPatchRAM",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "IntelBluetoothFirmware/IntelBTPatcher": {
+    "source": "https://github.com/lshbluesky/IntelBluetoothFirmware",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "RealtekRTL8111": {
+    "source": "https://github.com/Mieze/RTL8111_driver_for_OS_X",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "USBToolBox": {
+    "source": "https://github.com/USBToolBox/kext",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "itlwm": {
+    "source": "https://github.com/OpenIntelWireless/itlwm",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "AirportItlwm": {
+    "source": "https://github.com/laobamac/itlwm",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "HeliPort": {
+    "source": "https://github.com/OpenIntelWireless/HeliPort",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "SimpleHDA": {
+    "source": "https://github.com/laobamac/SimpleHDA",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "AMD patches": {
+    "source": "https://github.com/AMD-OSX/AMD_Vanilla",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "OpCore-Simplify": {
+    "source": "https://github.com/lzhoang2801/OpCore-Simplify",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "ProperTree": {
+    "source": "https://github.com/corpnewt/ProperTree",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "USBToolBox Windows": {
+    "source": "https://github.com/USBToolBox/tool",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "Rufus": {
+    "source": "https://github.com/pbatard/rufus",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "DebugEnhancer": {
+    "source": "https://github.com/acidanthera/DebugEnhancer",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "OpenCanopy resources": {
+    "source": "https://github.com/acidanthera/OcBinaryData",
+    "provenance": "baseline version and file hashes recorded; source project attribution"
+  },
+  "CtlnaAHCIPort": {
+    "source": "https://github.com/lzhoang2801/lzhoang2801.github.io/tree/main/public/extra-files",
+    "note": "Inherited from generated baseline; blob provenance not independently reconstructed"
+  },
+  "AppleMCEReporterDisabler": {
+    "source": "https://github.com/acidanthera/bugtracker/files/3703498/AppleMCEReporterDisabler.kext.zip",
+    "note": "Codeless baseline kext"
+  },
+  "UTBMap": {
+    "source": "local machine USB mapping",
+    "note": "Generated on this SER5, not a universal port map"
+  },
+  "HfsPlus/apfs_aligned": {
+    "source": "https://github.com/lzhoang2801/OpCore-Simplify",
+    "note": "Inherited from generated baseline; firmware/Apple-derived binary terms apply; hash recorded"
+  },
+  "ACPICA": {
+    "source": "https://github.com/open-acpica/acpica/releases/tag/20251212"
+  },
+  "certifi": {
+    "source": "https://pypi.org/project/certifi/2026.11.20/"
+  }
+}

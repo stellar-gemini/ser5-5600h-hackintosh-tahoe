@@ -1,0 +1,34 @@
+[
+  {
+    "Base": "",
+    "BaseSkip": 0,
+    "Comment": "SER5 GPP4 only: _PS0 to XPW0, companion SSDT required",
+    "Count": 1,
+    "Enabled": true,
+    "Find": "5F50533008700C00008400574649525B220BDC05700C0000C50057464952",
+    "Limit": 0,
+    "Mask": "",
+    "OemTableId": "41204D2049200000",
+    "Replace": "5850573008700C00008400574649525B220BDC05700C0000C50057464952",
+    "ReplaceMask": "",
+    "Skip": 0,
+    "TableLength": 21619,
+    "TableSignature": "44534454"
+  },
+  {
+    "Base": "",
+    "BaseSkip": 0,
+    "Comment": "SER5 GPP4 only: _PS3 to XPW3, companion SSDT required",
+    "Count": 1,
+    "Enabled": true,
+    "Find": "5F50533308700C0000840057464952",
+    "Limit": 0,
+    "Mask": "",
+    "OemTableId": "41204D2049200000",
+    "Replace": "5850573308700C0000840057464952",
+    "ReplaceMask": "",
+    "Skip": 0,
+    "TableLength": 21619,
+    "TableSignature": "44534454"
+  }
+]

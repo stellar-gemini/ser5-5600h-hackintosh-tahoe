@@ -1,0 +1,7 @@
+2026-11-29: PASS
+Two sanitized EFI profiles: structural checks and OpenCore 1.0.9 ocvalidate.
+Exact DSDT guard.
+Rejected wrong CPU core count and broadened ACPI rename.
+Own identity restoration changes only four intended fields; source unchanged.
+Repeated backup overwrite rejected.
+Not a runtime test of empty-identity templates. Personalized source EFI was boot-verified separately.

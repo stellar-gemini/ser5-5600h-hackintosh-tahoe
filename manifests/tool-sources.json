@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Python",
+    "version": "3.14.10",
+    "source": "https://www.python.org/downloads/release/python-31410/",
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe",
+    "filename": "python-3.14.10-amd64.exe",
+    "sha256": "92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965",
+    "bytes": 33498520
+  },
+  {
+    "name": "OpCore-Simplify",
+    "version": "6241330430f18a320a0e55724f0b4065e4b74de5",
+    "source": "https://github.com/lzhoang2801/OpCore-Simplify/commit/6241330430f18a320a0e55724f0b4065e4b74de5",
+    "url": "https://codeload.github.com/lzhoang2801/OpCore-Simplify/zip/6241330430f18a320a0e55724f0b4065e4b74de5",
+    "filename": "OpCore-Simplify-6241330430f1.zip",
+    "sha256": "4c30b4b3ee705111c90431b4d6e1f6e1a764b5e3848bc9da09b159436045e9fd",
+    "bytes": 2672693
+  },
+  {
+    "name": "USBToolBox kext",
+    "version": "1.2.0",
+    "source": "https://github.com/USBToolBox/kext/releases/tag/1.2.0",
+    "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip",
+    "filename": "USBToolBox-1.2.0-RELEASE.zip",
+    "sha256": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07",
+    "bytes": 60756
+  },
+  {
+    "name": "USBToolBox Windows",
+    "version": "0.2",
+    "source": "https://github.com/USBToolBox/tool/releases/tag/0.2",
+    "url": "https://github.com/USBToolBox/tool/releases/download/0.2/Windows.zip",
+    "filename": "USBToolBox-Windows-0.2.zip",
+    "sha256": "b528378e4d383b1ac7aa796f22245221343a4ca9ae03443b8bce80c90eaea8af",
+    "bytes": 11836574
+  },
+  {
+    "name": "ProperTree",
+    "version": "51ed53dbe3c96a81686ae1fc47f6d2a92f668159",
+    "source": "https://github.com/corpnewt/ProperTree/commit/51ed53dbe3c96a81686ae1fc47f6d2a92f668159",
+    "url": "https://codeload.github.com/corpnewt/ProperTree/zip/51ed53dbe3c96a81686ae1fc47f6d2a92f668159",
+    "filename": "ProperTree-51ed53dbe3c9.zip",
+    "sha256": "964273c86006f750785e810cfdf79bdc93ec0c93650daf54121d3712b734c9ac",
+    "bytes": 548056
+  },
+  {
+    "name": "Rufus Portable x64",
+    "version": "4.16",
+    "source": "https://github.com/pbatard/rufus/releases/tag/v4.16",
+    "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16p.exe",
+    "filename": "rufus-4.16p.exe",
+    "sha256": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc",
+    "bytes": 1985016
+  },
+  {
+    "name": "OpenCore fork RELEASE",
+    "version": "1.0.9",
+    "source": "https://github.com/lzhoang2801/OpenCorePkg/releases/tag/1.0.9",
+    "url": "https://github.com/lzhoang2801/OpenCorePkg/releases/download/1.0.9/OpenCore-1.0.9-RELEASE.zip",
+    "filename": "OpenCore-1.0.9-RELEASE.zip",
+    "sha256": "941538d301d5b7d969018ed70722feb45370dc657fca0df71527e15513ec1262",
+    "bytes": 10460707
+  },
+  {
+    "name": "AirportItlwm Tahoe RELEASE alpha",
+    "version": "2.4.0-alpha-7204c69",
+    "source": "https://github.com/laobamac/itlwm/releases/tag/v2.4.0-alpha",
+    "url": "https://github.com/laobamac/itlwm/releases/download/v2.4.0-alpha/AirportItlwm-Tahoe-v2.4.0-RELEASE-alpha-7204c69.zip",
+    "filename": "AirportItlwm-Tahoe-v2.4.0-RELEASE-alpha-7204c69.zip",
+    "sha256": "a5d098e6752592435c021aa6e8d08c64ee6aab9f2786660a6c72d7af1218fcf9",
+    "bytes": 15099363
+  },
+  {
+    "name": "HeliPort",
+    "version": "1.5.0",
+    "source": "https://github.com/OpenIntelWireless/HeliPort/releases/tag/v1.5.0",
+    "url": "https://github.com/OpenIntelWireless/HeliPort/releases/download/v1.5.0/HeliPort.dmg",
+    "filename": "HeliPort.dmg",
+    "sha256": "49cbe7abea742a3c662a836f14c05b79b3e6e6577c897b57101f5bd0a086eec8",
+    "bytes": 8601948
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "OpenCore": "1.0.9 RELEASE lzhoang2801 fork",
+  "boot_args": "keepsyms=1",
+  "security": {
+    "AllowSetDefault": true,
+    "ApECID": 0,
+    "AuthRestart": false,
+    "BlacklistAppleUpdate": true,
+    "DmgLoading": "Signed",
+    "EnablePassword": false,
+    "ExposeSensitiveData": 6,
+    "HaltLevel": 2147483648,
+    "PasswordHash": "",
+    "PasswordSalt": "",
+    "ScanPolicy": 0,
+    "SecureBootModel": "Disabled",
+    "Vault": "Optional"
+  },
+  "debug": {
+    "AppleDebug": false,
+    "ApplePanic": false,
+    "DisableWatchDog": true,
+    "DisplayDelay": 0,
+    "DisplayLevel": 0,
+    "LogModules": "*",
+    "SysReport": false,
+    "Target": 0
+  },
+  "boot": {
+    "ConsoleAttributes": 0,
+    "HibernateMode": "None",
+    "HibernateSkipsPicker": false,
+    "HideAuxiliary": true,
+    "InstanceIdentifier": "",
+    "LauncherOption": "Full",
+    "LauncherPath": "Default",
+    "PickerAttributes": 17,
+    "PickerAudioAssist": false,
+    "PickerMode": "External",
+    "PickerVariant": "Auto",
+    "PollAppleHotKeys": false,
+    "ShowPicker": true,
+    "TakeoffDelay": 0,
+    "Timeout": 5
+  },
+  "csr_active_config": "030a0000",
+  "DSDT_sha256": "e2cb1f6dff6f645c0020ba2ce6e875e7d3abe4e92e71c5514eb08e4256111107",
+  "automatic_system_sleep": 0,
+  "display_sleep_minutes": 10
+}

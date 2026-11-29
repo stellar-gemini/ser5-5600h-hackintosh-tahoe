@@ -1,0 +1,32 @@
+{
+  "AirportItlwm": {
+    "changed_files": [
+      "OC/config.plist"
+    ],
+    "cleared_fields": [
+      "PlatformInfo.Generic.SystemSerialNumber",
+      "PlatformInfo.Generic.MLB",
+      "PlatformInfo.Generic.SystemUUID",
+      "PlatformInfo.Generic.ROM",
+      "NVRAM Bluetooth cached controller data"
+    ],
+    "ocvalidate_exit_code": 0,
+    "runtime_status": "Personalized source EFI verified; sanitized derivative is an offline-validated template and requires own identity before use"
+  },
+  "itlwm_HeliPort": {
+    "changed_files": [
+      "OC/config.plist",
+      "OC/Kexts/itlwm.kext/Contents/Info.plist"
+    ],
+    "cleared_fields": [
+      "PlatformInfo.Generic.SystemSerialNumber",
+      "PlatformInfo.Generic.MLB",
+      "PlatformInfo.Generic.SystemUUID",
+      "PlatformInfo.Generic.ROM",
+      "NVRAM Bluetooth cached controller data",
+      "itlwm WiFiConfig removed"
+    ],
+    "ocvalidate_exit_code": 0,
+    "runtime_status": "Personalized source EFI verified; sanitized derivative is an offline-validated template and requires own identity before use"
+  }
+}

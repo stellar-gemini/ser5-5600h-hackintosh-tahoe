@@ -1,0 +1,167 @@
+[
+  {
+    "repo": "AMD-OSX/AMD_Vanilla",
+    "note": "License API unavailable; consult project source and original archive",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "ChefKissInc/ForgedInvariant",
+    "license": "NOASSERTION",
+    "file": "ChefKissInc_ForgedInvariant_LICENSE.md",
+    "source": "https://github.com/ChefKissInc/ForgedInvariant/blob/master/LICENSE.md",
+    "sha256": "432ddc940cbb2dc8f498b4e3ea1338c34e0e76aff0898235fa13de3175f3f258"
+  },
+  {
+    "repo": "ChefKissInc/NootedRed",
+    "license": "NOASSERTION",
+    "file": "ChefKissInc_NootedRed_LICENSE.md",
+    "source": "https://github.com/ChefKissInc/NootedRed/blob/master/LICENSE.md",
+    "sha256": "432ddc940cbb2dc8f498b4e3ea1338c34e0e76aff0898235fa13de3175f3f258"
+  },
+  {
+    "repo": "Mieze/RTL8111_driver_for_OS_X",
+    "note": "License API unavailable; consult project source and original archive",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "OpenIntelWireless/HeliPort",
+    "license": "BSD-3-Clause",
+    "file": "OpenIntelWireless_HeliPort_LICENSE",
+    "source": "https://github.com/OpenIntelWireless/HeliPort/blob/master/LICENSE",
+    "sha256": "db77cc13609caef0c045bae210a0794d61dbd7617d5461dd971b55c39b2256b0"
+  },
+  {
+    "repo": "OpenIntelWireless/itlwm",
+    "license": "GPL-2.0",
+    "file": "OpenIntelWireless_itlwm_LICENSE",
+    "source": "https://github.com/OpenIntelWireless/itlwm/blob/master/LICENSE",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "repo": "USBToolBox/kext",
+    "note": "License API unavailable; consult project source and original archive",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "USBToolBox/tool",
+    "license": "MIT",
+    "file": "USBToolBox_tool_LICENSE",
+    "source": "https://github.com/USBToolBox/tool/blob/master/LICENSE",
+    "sha256": "a6252942f90bce32c1074f0a669d6021e1a6f409c02db178d9055bc3b6a95e2f"
+  },
+  {
+    "repo": "acidanthera/AppleALC",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_AppleALC_LICENSE.txt",
+    "source": "https://github.com/acidanthera/AppleALC/blob/master/LICENSE.txt",
+    "sha256": "49f8ba3af70ae3fe5883f68759f7ddab40bd665b35439ea6b3f72f1b5b3229f7"
+  },
+  {
+    "repo": "acidanthera/BrcmPatchRAM",
+    "license": "GPL-2.0",
+    "file": "acidanthera_BrcmPatchRAM_LICENSE",
+    "source": "https://github.com/acidanthera/BrcmPatchRAM/blob/master/LICENSE",
+    "sha256": "a45d0bb572ed792ed34627a72621834b3ba92aab6e2cc4e04301dee7a728d753"
+  },
+  {
+    "repo": "acidanthera/BrightnessKeys",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_BrightnessKeys_LICENSE",
+    "source": "https://github.com/acidanthera/BrightnessKeys/blob/master/LICENSE",
+    "sha256": "17a0dd93c3b63e169260c44e5972065e88c0a749c88bb3a8666730b93445a3d1"
+  },
+  {
+    "repo": "acidanthera/DebugEnhancer",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_DebugEnhancer_LICENSE.txt",
+    "source": "https://github.com/acidanthera/DebugEnhancer/blob/master/LICENSE.txt",
+    "sha256": "9ef9bc3812b1e479b33d940623482ae56de90282a04de9e1776b4f0b218471f4"
+  },
+  {
+    "repo": "acidanthera/Lilu",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_Lilu_LICENSE.txt",
+    "source": "https://github.com/acidanthera/Lilu/blob/master/LICENSE.txt",
+    "sha256": "74c3ca48189b796b0d262866e67de8efba77a71516667ce68dc3a8f13c2a3c57"
+  },
+  {
+    "repo": "acidanthera/NVMeFix",
+    "license": "NOASSERTION",
+    "file": "acidanthera_NVMeFix_LICENSE.txt",
+    "source": "https://github.com/acidanthera/NVMeFix/blob/master/LICENSE.txt",
+    "sha256": "128310a94b293ed30e4f20124ac0e3e45020f00570f18272bd874a419e172d54"
+  },
+  {
+    "repo": "acidanthera/OcBinaryData",
+    "note": "License API unavailable; consult project source and original archive",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "acidanthera/OpenCorePkg",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_OpenCorePkg_LICENSE.txt",
+    "source": "https://github.com/acidanthera/OpenCorePkg/blob/master/LICENSE.txt",
+    "sha256": "4ca709aac88e7b297e794f464d6557203b23a4e92e792b579bb968fef2bce4c4"
+  },
+  {
+    "repo": "acidanthera/RestrictEvents",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_RestrictEvents_LICENSE.txt",
+    "source": "https://github.com/acidanthera/RestrictEvents/blob/master/LICENSE.txt",
+    "sha256": "e6a427bf43f8210c082a6527a7ca5d2b5a0d22309d9828ffcdf0614d352e758f"
+  },
+  {
+    "repo": "acidanthera/VirtualSMC",
+    "license": "BSD-3-Clause",
+    "file": "acidanthera_VirtualSMC_LICENSE.txt",
+    "source": "https://github.com/acidanthera/VirtualSMC/blob/master/LICENSE.txt",
+    "sha256": "5bceff635b9952d36af4e784ee02158cdddb6001584439cbd8a3520eb46a28e8"
+  },
+  {
+    "repo": "corpnewt/ProperTree",
+    "license": "BSD-3-Clause",
+    "file": "corpnewt_ProperTree_LICENSE",
+    "source": "https://github.com/corpnewt/ProperTree/blob/master/LICENSE",
+    "sha256": "2655b935ab0be8fc030b5927ba34c7c771e7a055cd5ffa18496783d4f3239e82"
+  },
+  {
+    "repo": "laobamac/SimpleHDA",
+    "note": "License API unavailable; consult project source and original archive",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "laobamac/itlwm",
+    "license": "GPL-2.0",
+    "file": "laobamac_itlwm_LICENSE",
+    "source": "https://github.com/laobamac/itlwm/blob/main/LICENSE",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "repo": "lshbluesky/IntelBluetoothFirmware",
+    "license": "GPL-3.0",
+    "file": "lshbluesky_IntelBluetoothFirmware_LICENSE",
+    "source": "https://github.com/lshbluesky/IntelBluetoothFirmware/blob/master/LICENSE",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "repo": "lzhoang2801/OpCore-Simplify",
+    "license": "BSD-3-Clause",
+    "file": "lzhoang2801_OpCore-Simplify_LICENSE",
+    "source": "https://github.com/lzhoang2801/OpCore-Simplify/blob/main/LICENSE",
+    "sha256": "235f761e44432e67993f5e73a1c609a9e618d361900296253b368504a2b92dc9"
+  },
+  {
+    "repo": "lzhoang2801/OpenCorePkg",
+    "license": "BSD-3-Clause",
+    "file": "lzhoang2801_OpenCorePkg_LICENSE.txt",
+    "source": "https://github.com/lzhoang2801/OpenCorePkg/blob/master/LICENSE.txt",
+    "sha256": "4ca709aac88e7b297e794f464d6557203b23a4e92e792b579bb968fef2bce4c4"
+  },
+  {
+    "repo": "pbatard/rufus",
+    "license": "GPL-3.0",
+    "file": "pbatard_rufus_LICENSE.txt",
+    "source": "https://github.com/pbatard/rufus/blob/master/LICENSE.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  }
+]

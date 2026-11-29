@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+personalized/
+downloads/
+private/
+*.img
+*.dmg
