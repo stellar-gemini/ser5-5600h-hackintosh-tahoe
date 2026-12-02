@@ -40,8 +40,8 @@
   "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": "6bc64e6d9e1b4dd1f7c6477365d0b7f14734aa00be76321205e1e7a105d4340b",
   "OC/Kexts/NVMeFix.kext/Contents/Info.plist": "497be1345c277df6cd131715e39c12c834ad22237b94a82d50b2039e10549d67",
   "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": "d32c743220011f162ac104cdf73b1bce71cca77459a54553e461b89b9837a4d6",
-  "OC/Kexts/NootedRed.kext/Contents/Info.plist": "a3910645c8618cfafb9cef8dc680cdb93107c8e6f0282edcbd372056d369ad62",
-  "OC/Kexts/NootedRed.kext/Contents/MacOS/NootedRed": "17233591492a0b6ad9384080d5c3c880b9177a4f90944482f871a483be00b5c7",
+  "OC/Kexts/NootedRed.kext/Contents/Info.plist": "0ebea11999e25a3cee46aa81245498863a895cc3b8f698649fab3b0f7e09ae83",
+  "OC/Kexts/NootedRed.kext/Contents/MacOS/NootedRed": "8b830a6cfe7d1ee3f440180fccc797f34120c627b1d0d8c9b64ff681f308ac8f",
   "OC/Kexts/RealtekRTL8111.kext/Contents/Info.plist": "6b8a99e7c4addb5bd3c2c23b1b13f529805ad77b8b5f7d5d8d874ba8ac7377e2",
   "OC/Kexts/RealtekRTL8111.kext/Contents/MacOS/RealtekRTL8111": "58466468a3dc6264150d7635c9d2ebcdd57dad4d44c363510dddc3feb771324c",
   "OC/Kexts/RealtekRTL8111.kext/Contents/Resources/en.lproj/InfoPlist.strings": "39cf2ee07b7b333e7c179d0bf4d798a5b72af6a4e584f51e642703bbfa4fc828",
@@ -115,5 +115,5 @@
   "OC/Resources/Label/Tool.lbl": "8009b579c70b91f032912694dd25da86bde6c194df1765914d099d8d8e4e7b35",
   "OC/Resources/Label/Windows.l2x": "c64885a9f5b7717321a49927de98f14d19cbb7ae121a1d0f9f62d7d74daf43e0",
   "OC/Resources/Label/Windows.lbl": "a19afffbcff69562165a6ec37125f07b140dc58f0f14d1522c326c5cab3c09b3",
-  "OC/config.plist": "bfb5b0d7784acf6f0d35be185c5ad26ee40a4de01d2d422a788399875b3639de"
+  "OC/config.plist": "bc58b6e52a4c836c591b460182abae6ee724735c0fed80e6a8252a92723d5096"
 }

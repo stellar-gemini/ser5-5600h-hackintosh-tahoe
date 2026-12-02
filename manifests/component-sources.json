@@ -20,8 +20,19 @@
     "provenance": "baseline version and file hashes recorded; source project attribution"
   },
   "NootedRed": {
-    "source": "https://github.com/ChefKissInc/NootedRed",
-    "provenance": "baseline version and file hashes recorded; source project attribution"
+    "source": "https://git.chefkiss.dev/AppleHax/NootedRed",
+    "AirportItlwm": {
+      "version": "0.9.0",
+      "build": "Nightly RELEASE",
+      "package": "NootedRed-0.9.0-RELEASE.zip",
+      "download": "https://git.chefkiss.dev/api/packages/AppleHax/generic/NootedRed/nightly/Artifacts.zip",
+      "executable_sha256": "8b830a6cfe7d1ee3f440180fccc797f34120c627b1d0d8c9b64ff681f308ac8f"
+    },
+    "itlwm_HeliPort": {
+      "version": "0.8.10",
+      "build": "RELEASE",
+      "release": "https://git.chefkiss.dev/AppleHax/NootedRed/releases/tag/v0.8.10"
+    }
   },
   "ForgedInvariant": {
     "source": "https://github.com/ChefKissInc/ForgedInvariant",

@@ -48,3 +48,7 @@ sysctl vm.swapusage
 建议用户补测：所有 USB2/USB3 端口、蓝牙键鼠/耳机、耳机口与麦克风、DP 音频、冷启动数次、显示器熄屏后无线、几小时正常使用。每次只改一组变量，保存工作 U 盘。升级 macOS、BIOS、OpenCore 或无线驱动前先备份当前全套。
 
 `tools/collect_diagnostics.command` 仅收集版本、驱动、服务存在性和电源状态，不收集完整 IORegistry、SSID、IP、MAC、密码或序列号；分享日志前仍应人工检查。
+
+## 2026-12-01 运行复测
+
+内置盘已验证 `revcpu=0` 使「关于本机」恢复。微信收藏在 `0.8.10` 和 `0.9.0` 均复现过 GPU 重置，后续暂未复现。详见[运行故障记录](runtime-troubleshooting.md)。

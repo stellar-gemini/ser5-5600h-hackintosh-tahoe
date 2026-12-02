@@ -1,6 +1,6 @@
 {
   "OpenCore": "1.0.9 RELEASE lzhoang2801 fork",
-  "boot_args": "keepsyms=1",
+  "boot_args": "keepsyms=1 revcpu=0",
   "security": {
     "AllowSetDefault": true,
     "ApECID": 0,
@@ -46,5 +46,9 @@
   "csr_active_config": "030a0000",
   "DSDT_sha256": "e2cb1f6dff6f645c0020ba2ce6e875e7d3abe4e92e71c5514eb08e4256111107",
   "automatic_system_sleep": 0,
-  "display_sleep_minutes": 10
+  "display_sleep_minutes": 10,
+  "RestrictEvents": {
+    "CPU_name_patch": "disabled by revcpu=0",
+    "software_update_patch": "sbvmm"
+  }
 }
